@@ -22,7 +22,7 @@
 //   lesson in progress keeps running; the new release is used on the next load.
 //
 // scripts/generate-service-worker.mjs replaces the BUILD line at build time.
-const BUILD = {"release":"40e1ca6f18496c65","entry":"/assets/index-q17zez-5.js","precache":["assets/index-q17zez-5.js","assets/index-C6iLuAEI.css","assets/page-analytics-d9e70a82a197.js"]};
+const BUILD = {"release":"e0c2b4d3127d224d","entry":"/assets/index-C5feEXej.js","precache":["assets/index-C5feEXej.js","assets/index-C6iLuAEI.css","assets/page-analytics-d9e70a82a197.js"]};
 
 const CACHE_PREFIX = "lingulet-";
 const RELEASE_CACHE_PREFIX = "lingulet-release-";
