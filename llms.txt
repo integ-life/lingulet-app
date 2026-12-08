@@ -1,0 +1,23 @@
+# Lingulet
+
+> Lingulet (lang.integ.life) is a language-learning web app by Integ Life (https://integ.life/). It turns what you want to read into language lessons: short readings, tappable vocabulary, quick checks and structured courses. Each course starts with a free five-minute first lesson that needs no sign-in.
+
+## Courses (English interface)
+
+- [Free interactive English course](https://lang.integ.life/learn/en/en/index.html): Start learning English with a five-minute first lesson—no sign-in first. Explore the complete 10-unit Stage 1 path.
+- [Free interactive Indonesian course](https://lang.integ.life/learn/en/id/index.html): Start learning Indonesian with a five-minute first lesson—no sign-in first. Explore the complete 10-unit Stage 1 path.
+- [Free interactive Spanish course](https://lang.integ.life/learn/en/es/index.html): Start learning Spanish with a five-minute first lesson—no sign-in first. Explore the complete 10-unit Stage 1 path.
+- [Free interactive French course](https://lang.integ.life/learn/en/fr/index.html): Start learning French with a five-minute first lesson—no sign-in first. Explore the complete 10-unit Stage 1 path.
+- [Free interactive German course](https://lang.integ.life/learn/en/de/index.html): Start learning German with a five-minute first lesson—no sign-in first. Explore the complete 10-unit Stage 1 path.
+- [Free interactive Brazilian Portuguese course](https://lang.integ.life/learn/en/pt-BR/index.html): Start learning Brazilian Portuguese with a five-minute first lesson—no sign-in first. Explore the complete 10-unit Stage 1 path.
+- [Free interactive Italian course](https://lang.integ.life/learn/en/it/index.html): Start learning Italian with a five-minute first lesson—no sign-in first. Explore the complete 10-unit Stage 1 path.
+- [Free interactive Russian course](https://lang.integ.life/learn/en/ru/index.html): Start learning Russian with a five-minute first lesson—no sign-in first. Explore the complete 10-unit Stage 1 path.
+- [Free interactive Vietnamese course](https://lang.integ.life/learn/en/vi/index.html): Start learning Vietnamese with a five-minute first lesson—no sign-in first. Explore the complete 10-unit Stage 1 path.
+
+The same course pages exist with other interface languages: 中文 (https://lang.integ.life/learn/zh-CN/<language>/index.html), Bahasa Indonesia (https://lang.integ.life/learn/id/<language>/index.html), 日本語 (https://lang.integ.life/learn/ja/<language>/index.html), where <language> is one of en, id, es, fr, de, pt-BR, it, ru, vi.
+
+## More
+
+- [Lingulet](https://lang.integ.life/): the app.
+- [Sitemap](https://lang.integ.life/sitemap.xml): every public course page.
+- [Integ Life](https://integ.life/): the family of sites Lingulet belongs to.
