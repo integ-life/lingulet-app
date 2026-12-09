@@ -4,15 +4,15 @@
 
 ## Courses (English interface)
 
-- [Free interactive English course](https://lang.integ.life/learn/en/en/index.html): Start learning English with a five-minute first lesson—no sign-in first. Explore the complete 10-unit Stage 1 path.
-- [Free interactive Indonesian course](https://lang.integ.life/learn/en/id/index.html): Start learning Indonesian with a five-minute first lesson—no sign-in first. Explore the complete 10-unit Stage 1 path.
-- [Free interactive Spanish course](https://lang.integ.life/learn/en/es/index.html): Start learning Spanish with a five-minute first lesson—no sign-in first. Explore the complete 10-unit Stage 1 path.
-- [Free interactive French course](https://lang.integ.life/learn/en/fr/index.html): Start learning French with a five-minute first lesson—no sign-in first. Explore the complete 10-unit Stage 1 path.
-- [Free interactive German course](https://lang.integ.life/learn/en/de/index.html): Start learning German with a five-minute first lesson—no sign-in first. Explore the complete 10-unit Stage 1 path.
-- [Free interactive Brazilian Portuguese course](https://lang.integ.life/learn/en/pt-BR/index.html): Start learning Brazilian Portuguese with a five-minute first lesson—no sign-in first. Explore the complete 10-unit Stage 1 path.
-- [Free interactive Italian course](https://lang.integ.life/learn/en/it/index.html): Start learning Italian with a five-minute first lesson—no sign-in first. Explore the complete 10-unit Stage 1 path.
-- [Free interactive Russian course](https://lang.integ.life/learn/en/ru/index.html): Start learning Russian with a five-minute first lesson—no sign-in first. Explore the complete 10-unit Stage 1 path.
-- [Free interactive Vietnamese course](https://lang.integ.life/learn/en/vi/index.html): Start learning Vietnamese with a five-minute first lesson—no sign-in first. Explore the complete 10-unit Stage 1 path.
+- [Free online English course](https://lang.integ.life/learn/en/en/index.html): Free online English course: 10 interactive Stage 1 units, starting with a five-minute first lesson. No sign-in needed to start—learn right in your browser.
+- [Free online Indonesian course](https://lang.integ.life/learn/en/id/index.html): Free online Indonesian course: 10 interactive Stage 1 units, starting with a five-minute first lesson. No sign-in needed to start—learn right in your browser.
+- [Free online Spanish course](https://lang.integ.life/learn/en/es/index.html): Free online Spanish course: 10 interactive Stage 1 units, starting with a five-minute first lesson. No sign-in needed to start—learn right in your browser.
+- [Free online French course](https://lang.integ.life/learn/en/fr/index.html): Free online French course: 10 interactive Stage 1 units, starting with a five-minute first lesson. No sign-in needed to start—learn right in your browser.
+- [Free online German course](https://lang.integ.life/learn/en/de/index.html): Free online German course: 10 interactive Stage 1 units, starting with a five-minute first lesson. No sign-in needed to start—learn right in your browser.
+- [Free online Brazilian Portuguese course](https://lang.integ.life/learn/en/pt-BR/index.html): Free online Brazilian Portuguese course: 10 interactive Stage 1 units, starting with a five-minute first lesson. No sign-in needed to start—learn right in your browser.
+- [Free online Italian course](https://lang.integ.life/learn/en/it/index.html): Free online Italian course: 10 interactive Stage 1 units, starting with a five-minute first lesson. No sign-in needed to start—learn right in your browser.
+- [Free online Russian course](https://lang.integ.life/learn/en/ru/index.html): Free online Russian course: 10 interactive Stage 1 units, starting with a five-minute first lesson. No sign-in needed to start—learn right in your browser.
+- [Free online Vietnamese course](https://lang.integ.life/learn/en/vi/index.html): Free online Vietnamese course: 10 interactive Stage 1 units, starting with a five-minute first lesson. No sign-in needed to start—learn right in your browser.
 
 The same course pages exist with other interface languages: 中文 (https://lang.integ.life/learn/zh-CN/<language>/index.html), Bahasa Indonesia (https://lang.integ.life/learn/id/<language>/index.html), 日本語 (https://lang.integ.life/learn/ja/<language>/index.html), where <language> is one of en, id, es, fr, de, pt-BR, it, ru, vi.
 
