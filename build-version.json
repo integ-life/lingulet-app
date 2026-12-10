@@ -2,9 +2,9 @@
   "schema": "integ.life/build-version/v1",
   "repository": "integ-life/lingulet",
   "service": "lang.integ.life",
-  "version": "git-c1081a88c7f1",
-  "commit": "c1081a88c7f1",
-  "builtAt": "2026-12-10T07:03:38.252Z",
+  "version": "git-324c7a85f792",
+  "commit": "324c7a85f792",
+  "builtAt": "2026-12-10T07:06:42.752Z",
   "dirty": false,
   "uiVersion": "0.8.2"
 }
